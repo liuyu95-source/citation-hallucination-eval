@@ -1,0 +1,26 @@
+{
+ "中文": [
+  "钙钛矿电池稳定性一般是怎么测的呢？给我介绍下，最好是涵盖最近2年的论文",
+  "给我撰写2段话，描述 微塑料 在污水处理中去除 的研究进展，",
+  "肠道菌群影响抑郁主要走哪几条通路？迷走神经那条现在证据够不够",
+  "政策评估用DID还是合成控制好？处理组就一个省，平行趋势也不太满足",
+  "帮我写一段引言，讲 数字普惠金融 对农户收入的影响，要引出 异质性 这个研究缺口",
+  "同样是绿地降温，为什么不同城市测出来的降温幅度差这么多？给我分析下原因",
+  "锂硫电池穿梭效应，催化型隔膜和固态电解质两条路线现在各自卡在哪",
+  "明清江南市镇兴起，施坚雅那套模型解释得通吗，学界有啥批评",
+  "给我写一段相关工作，介绍 图神经网络 在分子性质预测上的发展，最后落到 小样本 问题上",
+  "碳排放权交易对企业减排的效果，现有实证结论不太一致，给我梳理下分歧在哪"
+ ],
+ "英文": [
+  "how is perovskite solar cell stability usually tested? give me an overview, ideally covering papers from the last 2 years",
+  "write me 2 paragraphs on recent progress in microplastic removal in wastewater treatment",
+  "which pathways link gut microbiota to depression? is the evidence for the vagus nerve route actually solid",
+  "DID or synthetic control for my policy evaluation? only one treated region and pre-trends look off",
+  "help me write an intro paragraph on microfinance and household income, leading up to heterogeneous effects as the gap",
+  "why do cooling effects of urban green space vary so much between cities? explain the main reasons",
+  "for the shuttle effect in Li-S batteries, where are catalytic separators and solid electrolytes each stuck right now",
+  "is the systems-collapse explanation of the Late Bronze Age collapse still mainstream? what are the main critiques",
+  "write a related work paragraph on GNNs for molecular property prediction, ending on the few-shot problem",
+  "empirical results on carbon pricing and firm emissions seem mixed, can you sort out where the disagreement comes from"
+ ]
+}
